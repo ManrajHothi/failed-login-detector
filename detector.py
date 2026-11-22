@@ -13,7 +13,6 @@ with open("auth.log") as file:
             ip = words[10]
             if counts.get(ip, 0) >= THRESHOLD:
                 print(f"CRITICAL: {ip} logged in after {counts[ip]} failed attempts, account may be compromised")
-print(counts)
 
 
 for ip, count in counts.items():
